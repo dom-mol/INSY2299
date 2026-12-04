@@ -16,6 +16,7 @@ Each deck is one self-contained HTML file.
     INSY2299 - Session-11/index.html  Session 11 deck
     INSY2299 - Session-12/index.html  Session 12 deck
     INSY2299 - Session-13/index.html  Session 13 deck
+    INSY2299 - Session-14/index.html  Session 14 deck
 
 ## Publishing an update
 
