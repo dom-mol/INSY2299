@@ -1415,7 +1415,7 @@ h3.pro{color:var(--ok-ink)} h3.con{color:var(--short-ink)}
       <div style="display:flex; flex-direction:column; gap:10px; min-width:0">
         <ol class="sk-parts" id="sk-parts"><li><button type="button" aria-pressed="false" data-p="meta"><b>Name and description</b><span>When Claude should use the skill, and what it is called in the panel.</span></button></li><li><button type="button" aria-pressed="false" data-p="rules"><b>Rules 1–7</b><span>The company’s decisions, in the order Claude applies them.</span></button></li><li><button type="button" aria-pressed="false" data-p="out"><b>Output</b><span>Three new sheets; the original export is never touched.</span></button></li><li><button type="button" aria-pressed="false" data-p="check"><b>Check before you finish</b><span>Claude reconciles with the control total and explains any gap.</span></button></li></ol>
         <div class="row"><button type="button" class="btn" id="sk-copy">Copy SKILL.md</button></div>
-        <span class="small" id="sk-cm" aria-live="polite">Upload the .zip to Claude to install it.</span>
+        <span class="small" id="sk-cm" aria-live="polite">Get the skill on Blackboard: <b>Datasets → SKILL.md</b>. Upload it to Claude to install it.</span>
       </div>
       <pre class="sk-md" id="sk-md" tabindex="0" aria-label="SKILL.md"></pre>
     </div>
@@ -1430,7 +1430,7 @@ h3.pro{color:var(--ok-ink)} h3.con{color:var(--short-ink)}
     <div class="cols" style="grid-template-columns:1fr 1fr; align-items:start">
       <div class="card"><h3>Steps</h3>
         <ol class="sk-steps">
-          <li><b>Before class:</b> upload <span class="mono">clean-sales-export.zip</span> in Claude’s settings: <b>Plugins → Skills → Add → Upload plugin</b>, then select the .zip file.</li>
+          <li><b>Before class:</b> get the skill from Blackboard (<b>Datasets → SKILL.md</b>) and upload it in Claude’s settings: <b>Plugins → Skills → Add → Upload plugin</b>, then select the file.</li>
           <li>Open <span class="mono">CommerceDB_Sales_Export.xlsx</span> and type <span class="mono">/clean-sales-export</span> in the Claude panel.</li>
           <li>Open the <b>Check</b> sheet and compare it with the expected values.</li>
           <li><b>Extra:</b> run the built-in <span class="mono">/clean-data-xls</span> on a copy. Which rules did it guess differently?</li>
